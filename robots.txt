@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sourceium.vercel.app/sitemap.xml
+Sitemap: https://HaldarAi.cv/sitemap.txt
