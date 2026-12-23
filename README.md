@@ -101,6 +101,6 @@ If you enjoy what I make, you can help me keep building. Every bit goes into mor
 
 Working on an Android idea, or just want to talk code, AI agents and games? [Write to me](mailto:haldarai@zohomail.com), I read everything.
 
-© 2026 Subhojit Haldar · Made in India
+<br><sub>© 2026 Subhojit Haldar · Made in India</sub>
 
 </div>
